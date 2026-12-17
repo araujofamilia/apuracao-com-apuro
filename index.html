@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<!-- Google Analytics (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-01X9HD6QHX"><x/script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-01X9HD6QHX');
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apuração com apuro | Apuração Jornalística</title>
+    <meta name="description" content="Casos recentes de apuração jornalística e leituras de acesso aberto sobre o método, conferidos em fonte. Nova leva toda semana, da disciplina Apuração Jornalística da PUC-Campinas.">
+    <link rel="canonical" href="https://araujofamilia.github.io/apuracao-com-apuro/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Artur Araujo">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:url" content="https://araujofamilia.github.io/apuracao-com-apuro/">
+    <meta property="og:title" content="Apuração com apuro | Apuração Jornalística">
+    <meta property="og:description" content="Casos recentes de apuração jornalística e leituras de acesso aberto sobre o método, conferidos em fonte. Nova leva toda semana, da disciplina Apuração Jornalística da PUC-Campinas.">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Apuração com apuro | Apuração Jornalística">
+    <meta name="twitter:description" content="Casos recentes de apuração jornalística e leituras de acesso aberto sobre o método, conferidos em fonte. Nova leva toda semana, da disciplina Apuração Jornalística da PUC-Campinas.">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --bg: #EEEEEE;
+            --card: #FFFFFF;
+            --ink: #12141C;
+            --muted: #5A6474;
+            --accent: #0F5C63;
+            --accent-strong: #0A4248;
+            --accent-soft: #E1EFF0;
+            --line: #D6D6D6;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg);
+            background-image: radial-gradient(rgba(0, 0, 0, 0.07) 1px, transparent 1px);
+            background-size: 22px 22px;
+            color: var(--ink);
+            line-height: 1.6;
+            padding: 2rem;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        header {
+            margin-bottom: 2.5rem;
+        }
+
+        .tagline {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 1rem;
+        }
+
+        .cursor {
+            display: inline-block;
+            width: 0.55em;
+            height: 1em;
+            background: var(--accent);
+            margin-left: 0.35em;
+            vertical-align: text-bottom;
+            animation: blink 1.1s steps(1) infinite;
+        }
+
+        @keyframes blink {
+            50% { opacity: 0; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .cursor { animation: none; }
+        }
+
+        h1 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 2.6rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            margin-bottom: 1rem;
+            line-height: 1.15;
+        }
+
+        .subtitle {
+            font-size: 1rem;
+            margin-bottom: 2rem;
+            max-width: 660px;
+        }
+
+        .subtitle a, .intro a, footer a {
+            color: var(--accent-strong);
+            text-underline-offset: 2px;
+        }
+
+        .meta {
+            font-size: 0.9rem;
+            color: var(--muted);
+            margin-bottom: 1.5rem;
+        }
+
+        .changelog {
+            display: inline-flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+            background: var(--accent-soft);
+            border: 1px solid var(--line);
+            border-radius: 6px;
+            padding: 0.5rem 0.9rem;
+            font-size: 0.82rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .changelog-atual,
+        .changelog-anteriores,
+        .changelog-contador {
+            flex-basis: 100%;
+            line-height: 1.55;
+        }
+
+        .changelog-anteriores summary {
+            cursor: pointer;
+            color: var(--accent-strong);
+            font-weight: 600;
+        }
+
+        .changelog-anteriores p {
+            margin-top: 0.75rem;
+        }
+
+        .changelog-contador {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.4rem;
+            color: var(--muted, #666);
+        }
+
+        .changelog-label {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.66rem;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--accent-strong);
+            background: var(--card);
+            padding: 0.15rem 0.5rem;
+            border-radius: 4px;
+        }
+
+        .hit-counter-inline {
+            margin-left: 0.4rem;
+            display: inline-flex;
+            align-items: center;
+        }
+
+        .hit-counter-inline img {
+            vertical-align: middle;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .stat {
+            display: flex;
+            flex-direction: column;
+            background: var(--card);
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            padding: 1rem 1.5rem;
+        }
+
+        .stat-number {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 1.9rem;
+            font-weight: 600;
+            color: var(--accent);
+            line-height: 1.2;
+            margin-bottom: 0.3rem;
+        }
+
+        .stat-label {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.68rem;
+            color: var(--muted);
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            max-width: 200px;
+        }
+
+        .intro {
+            margin-bottom: 1.5rem;
+            max-width: 720px;
+        }
+
+        .toolbar {
+            background: var(--card);
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            padding: 1rem;
+            margin-bottom: 2.5rem;
+        }
+
+        #search-input {
+            width: 100%;
+            padding: 0.8rem;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.9rem;
+            color: var(--ink);
+            border: 1px solid var(--line);
+            border-radius: 6px;
+            background: var(--bg);
+        }
+
+        #search-input::placeholder {
+            color: #9AA5B1;
+        }
+
+        #search-input:focus {
+            outline: none;
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px rgba(15, 92, 99, 0.15);
+        }
+
+        .chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 0.8rem;
+        }
+
+        .chip {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.74rem;
+            padding: 0.35rem 0.8rem;
+            border-radius: 999px;
+            border: 1px solid var(--line);
+            background: var(--bg);
+            color: var(--ink);
+            cursor: pointer;
+        }
+
+        .chip:hover {
+            border-color: var(--accent);
+        }
+
+        .chip[aria-pressed="true"] {
+            background: var(--accent);
+            border-color: var(--accent);
+            color: #FFFFFF;
+        }
+
+        .chip:focus-visible, a:focus-visible, .back-to-top:focus-visible {
+            outline: 3px solid rgba(15, 92, 99, 0.4);
+            outline-offset: 2px;
+        }
+
+        .grupo {
+            margin-bottom: 3rem;
+        }
+
+        .grupo h2 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+            letter-spacing: -0.01em;
+            padding-bottom: 0.5rem;
+            margin-bottom: 0.5rem;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .grupo-desc {
+            color: var(--muted);
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .caso {
+            background: var(--card);
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            border: 1px solid var(--line);
+            border-left: 3px solid var(--accent);
+            border-radius: 8px;
+            scroll-margin-top: 1rem;
+        }
+
+        .caso:target {
+            box-shadow: 0 0 0 3px rgba(15, 92, 99, 0.28);
+        }
+
+        .caso h3 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.12rem;
+            font-weight: 600;
+            line-height: 1.35;
+            margin-bottom: 0.8rem;
+        }
+
+        .caso p {
+            margin-bottom: 0.8rem;
+        }
+
+        .case-meta {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.7rem;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: var(--muted);
+            margin-bottom: 0.6rem;
+        }
+
+        .case-meta a, .case-sources a, .caso p a {
+            color: var(--accent-strong);
+            text-underline-offset: 2px;
+        }
+
+        .case-meta a:hover, .case-sources a:hover, .caso p a:hover, .subtitle a:hover, .intro a:hover, footer a:hover {
+            color: var(--accent);
+        }
+
+        .caso .case-sources {
+            font-size: 0.85rem;
+            color: var(--muted);
+            margin-bottom: 0;
+        }
+
+        .no-results {
+            text-align: center;
+            padding: 2rem;
+            color: var(--muted);
+        }
+
+        .fecho {
+            color: var(--muted);
+            font-size: 0.95rem;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        footer {
+            margin-top: 4rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--line);
+            font-size: 0.9rem;
+            color: var(--muted);
+            text-align: center;
+        }
+
+        .back-to-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            background: var(--accent);
+            color: #FFFFFF;
+            border: none;
+            width: 50px;
+            height: 50px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1.2rem;
+            display: none;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .back-to-top:hover {
+            opacity: 0.85;
+        }
+
+        .back-to-top.show {
+            display: flex;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 1rem;
+            }
+
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            .stat-number {
+                font-size: 1.5rem;
+            }
+        }
+        .leia-tambem, .autor { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 1.5rem; margin-bottom: 1.5rem; }
+        .leia-tambem { border-left: 3px solid var(--accent); }
+        .leia-tambem .rotulo, .autor .rotulo { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-strong); margin-bottom: 0.5rem; }
+        .leia-tambem h3, .autor h2 { font-family: 'Space Grotesk', sans-serif; font-size: 1.15rem; font-weight: 600; margin-bottom: 0.6rem; }
+        .leia-tambem p, .autor p { margin-bottom: 0.8rem; }
+        .leia-tambem p:last-child, .autor p:last-child { margin-bottom: 0; }
+        .leia-tambem a, .autor a, .meta a { color: var(--accent-strong); text-underline-offset: 2px; }
+        .leia-tambem a:hover, .autor a:hover, .meta a:hover { color: var(--accent); }
+
+    
+        .ver-imagem { display:flex; flex-wrap:wrap; gap:0.5rem; align-items:center; margin:0.6rem 0 1rem; font-size:0.85rem; }
+        .ver-imagem span { font-family:'JetBrains Mono', monospace; font-size:0.7rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--muted); }
+        .ver-imagem a { display:inline-block; background:var(--accent-soft); color:var(--accent-strong); border:1px solid var(--accent); border-radius:999px; padding:0.25rem 0.8rem; text-decoration:none; font-weight:500; }
+        .ver-imagem a:hover { background:var(--accent); color:#fff; }
+        .fotos { display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:0.8rem; margin:0.8rem 0 1.2rem; }
+        .fotos figure, figure.diagrama { margin:0; }
+        .fotos img { width:100%; height:220px; object-fit:cover; border-radius:6px; border:1px solid var(--line); display:block; background:var(--line); }
+        figure.diagrama { margin:1rem 0 1.2rem; }
+        .fotos figcaption, figure.diagrama figcaption { font-size:0.78rem; color:var(--muted); margin-top:0.35rem; line-height:1.4; }
+        .fotos figcaption a { color:var(--muted); }
+    
+        .manchete { background: var(--accent-soft); border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 8px; padding: 1.5rem; margin-bottom: 2rem; }
+        .manchete .rotulo, .leia-tambem .rotulo { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-strong); margin-bottom: 0.5rem; }
+        .manchete p { font-size: 1.05rem; }
+        .manchete a { color: var(--accent-strong); text-underline-offset: 2px; }
+        h3.subgrupo { font-family: 'Space Grotesk', sans-serif; font-size: 1.2rem; font-weight: 600; margin: 2rem 0 1rem; }
+        .tabela-rolagem { overflow-x: auto; margin-bottom: 2rem; background: var(--card); border: 1px solid var(--line); border-radius: 8px; }
+        table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+        th, td { text-align: left; padding: 0.7rem 0.9rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+        th { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-strong); background: var(--accent-soft); }
+        tr:last-child td { border-bottom: none; }
+        td a { color: var(--accent-strong); text-underline-offset: 2px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="tagline">Apuração Jornalística · leituras e casos da semana<span class="cursor" aria-hidden="true"></span></div>
+            <h1>Apuração com apuro</h1>
+            <p class="subtitle">Como se descobre, confere e confirma uma informação antes de publicar. Toda semana, uma leva de casos recentes de apuração bem feita (e de erros corrigidos à vista do leitor) e de leituras que explicam o método por trás deles, tudo conferido em fonte e com o link para você ler no original.</p>
+            <div class="meta"><strong><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/professorarturaraujo/">Artur Araújo</a></strong> · Jornalismo, PUC-Campinas · <a target="_blank" rel="noopener noreferrer" href="https://professorarturaraujo.com/apuracao-jornalistica-2027/">página da disciplina</a> · <a target="_blank" rel="noopener noreferrer" href="https://professorarturaraujo.com">professorarturaraujo.com</a><br>Primeira leva em 17 de dezembro de 2026</div>
+            <div class="changelog">
+                <span class="changelog-label">O que mudou</span>
+                <div class="changelog-atual">17 de dezembro de 2026: primeira leva, com seis casos (Folha de S.Paulo, Campo Grande News, Agência Lupa, g1 RS, Valor Econômico e Nieman Lab) e dez leituras, de Meditsch (1997) a Christofoletti e Vieira (2025).</div>
+                <div class="changelog-contador">
+                    <span class="hit-counter-inline">
+                    <img src="https://hits.sh/araujofamilia.github.io/apuracao-com-apuro/.svg?style=flat-square&amp;label=leituras&amp;color=0e1420&amp;labelColor=0f5c63" alt="Número de leituras desta página" width="70" height="20" loading="lazy">
+                    </span>
+                </div>
+            </div>
+            <div class="hero-stats"><div class="stat"><div class="stat-number" id="stat-rodadas">...</div><div class="stat-label">Levas semanais</div></div><div class="stat"><div class="stat-number" id="stat-casos">...</div><div class="stat-label">Casos conferidos</div></div><div class="stat"><div class="stat-number" id="stat-leituras">...</div><div class="stat-label">Leituras conferidas</div></div></div>
+        </header>
+        <main>
+            <p class="intro">Apurar é o trabalho de descobrir o que aconteceu e de saber dizer como se sabe. Cada leva abre com o destaque da semana e segue em duas partes: os casos, reportagens e checagens recentes em que dá para ver a apuração funcionando, e as leituras, artigos de acesso aberto que dão nome ao que os repórteres fizeram. A página acompanha a disciplina Apuração Jornalística, na PUC-Campinas, mas é aberta a quem se interessar.</p>
+            <section class="grupo rodada" id="leva-2026-12-17">
+                <h2>17 de dezembro de 2026</h2>
+                <p class="grupo-desc">Primeira leva: a diferença entre o que se diz e o que se registra, a promessa que vira pergunta e o erro que se corrige em público.</p>
+                <p class="ver-imagem"><span>No blog:</span> <a target="_blank" rel="noopener noreferrer" href="https://professorarturaraujo.com/2026/12/24/seis-casos-e-dez-leituras-para-apurar-com-apuro/">Seis casos e dez leituras para apurar com apuro</a></p>
+                <div class="manchete">
+                    <div class="rotulo">Destaque da semana</div>
+                    <p>Em duas escolas estaduais do interior paulista que adotaram o modelo cívico-militar, quase todos os pais votaram a favor e dizem se sentir mais seguros. A <strong>Folha de S.Paulo</strong> foi além da impressão: pediu às escolas, pela Lei de Acesso à Informação, os registros de ocorrências e encontrou números em alta. Num caso só aparece a lição inteira da apuração: a versão de quem fala, o registro de quem conta e a disputa sobre a própria conta. <a href="#civico-militares">Leia o caso</a>.</p>
+                </div>
+                <h3 class="subgrupo">Nesta leva</h3>
+                <div class="tabela-rolagem">
+                <table>
+                    <thead><tr><th>Caso ou leitura</th><th>Tema</th><th>Quando</th></tr></thead>
+                    <tbody>
+                        <tr><td><a href="#civico-militares">Escolas cívico-militares: o que os pais dizem e o que os registros mostram</a></td><td>Fato, versão e dado</td><td>15/12/2026</td></tr>
+                        <tr><td><a href="#buracos">A promessa dos 3 mil buracos por dia</a></td><td>Da pauta à pergunta</td><td>09/12/2026</td></tr>
+                        <tr><td><a href="#presentao">O "presentão" de Trump que a BBC nunca noticiou</a></td><td>Checagem</td><td>15/12/2026</td></tr>
+                        <tr><td><a href="#g1-transparencia">Como nasce uma notícia no g1 RS</a></td><td>Transparência do método</td><td>11/08/2026</td></tr>
+                        <tr><td><a href="#bacalhau">O cacau que era bacalhau</a></td><td>Erro e correção</td><td>15/12/2026</td></tr>
+                        <tr><td><a href="#backstory">Backstory, a IA que investiga imagens, e o erro dela</a></td><td>IA na apuração</td><td>19/08/2026</td></tr>
+                        <tr><td><a href="#santana">Santana: o repórter e o jornalista cordial</a></td><td>O que é apurar</td><td>2009</td></tr>
+                        <tr><td><a href="#tambosi">Tambosi: informação não é conhecimento</a></td><td>O que é apurar</td><td>2005</td></tr>
+                        <tr><td><a href="#rocha-noronha">Rocha e Noronha: o método da Agência Pública</a></td><td>O que é apurar</td><td>2016</td></tr>
+                        <tr><td><a href="#meditsch">Meditsch: o jornalismo é uma forma de conhecimento?</a></td><td>O que é apurar</td><td>1997</td></tr>
+                        <tr><td><a href="#gislene-silva">Gislene Silva: por que um fato vira notícia</a></td><td>A pauta</td><td>2005</td></tr>
+                        <tr><td><a href="#piccinin">Piccinin, Paulino e Santos: a pauta sugerida por IA</a></td><td>A pauta e a IA</td><td>2025</td></tr>
+                        <tr><td><a href="#souza-ramos">Souza e Ramos: "ouça sempre o outro lado"</a></td><td>Fontes</td><td>2019</td></tr>
+                        <tr><td><a href="#karam-schmitz">Karam e Schmitz: a ética de lado a lado</a></td><td>Fontes e ética</td><td>2010</td></tr>
+                        <tr><td><a href="#christofoletti-vieira">Christofoletti e Vieira: erro jornalístico ou fake news?</a></td><td>Erro e correção</td><td>2025</td></tr>
+                        <tr><td><a href="#steensen">Steensen e colegas: a crítica da fonte</a></td><td>Verificação</td><td>2022</td></tr>
+                    </tbody>
+                </table>
+                </div>
+
+                <h3 class="subgrupo">Os casos</h3>
+
+                <article class="caso item-caso" id="civico-militares">
+                    <div class="case-meta">Fato, versão e dado · Folha de S.Paulo · 15 de dezembro de 2026</div>
+                    <h3>Escolas cívico-militares: o que os pais dizem e o que os registros mostram</h3>
+                    <p><strong>O que é.</strong> Reportagem de Gia Matheus Almeida e Carol Bueno de Oliveira, da Folha, em duas escolas estaduais que adotaram o modelo cívico-militar: a Pedro Pedrosa, em Nhandeara, e a Tonico Barão, em General Salgado. Na votação de adesão, a primeira teve 402 votos a favor e 1 contra; a segunda, 218 a favor e 89 contra. Os pais falam em mais segurança. Os registros de ocorrências das próprias escolas, obtidos por Lei de Acesso à Informação, contam outra coisa: de janeiro a outubro, a Pedro Pedrosa passou de 96 episódios em 2025 para 126 em 2026, e a Tonico Barão, de 53 para 59. A Secretaria da Educação contesta a conta, diz que a contagem oficial mudou de categorias de um ano para o outro e que os registros misturam indisciplina com violência.</p>
+                    <p><strong>Por que importa.</strong> A sensação de mais segurança é uma percepção, legítima e verdadeira como percepção. O voto mede apoio, não segurança. O registro é um dado, mas tem autor, critério e período, e pode ser disputado. A reportagem não escolhe lado: põe cada camada no seu lugar e diz ao leitor o que cada fonte sustenta e como se sabe. É a diferença entre ouvir uma versão e apurar um fato.</p>
+                    <p class="case-sources">Para ler: <a target="_blank" rel="noopener noreferrer" href="https://www1.folha.uol.com.br/educacao/2026/12/pais-relatam-mais-seguranca-em-escolas-civico-militares-de-sp-mas-registros-de-casos-crescem.shtml">Folha de S.Paulo, 15/12/2026</a> (conteúdo para assinantes).</p>
+                </article>
+
+                <article class="caso item-caso" id="buracos">
+                    <div class="case-meta">Da pauta à pergunta · Campo Grande News · 9 de dezembro de 2026</div>
+                    <h3>A promessa dos 3 mil buracos por dia</h3>
+                    <p><strong>O que é.</strong> A Prefeitura de Campo Grande (MS) anunciou que tamparia 3 mil buracos por dia. Guilherme Cavalcante e Lúcia Morel, do Campo Grande News, pediram os números à Secretaria de Infraestrutura pela Lei de Acesso à Informação e fizeram a conta: 59.001 reparos de setembro a novembro, média de 843 por dia, 28,1% do que foi prometido. A prefeitura respondeu que os 3 mil eram uma projeção de capacidade, que depende de clima e de equipes.</p>
+                    <p><strong>Por que importa.</strong> "Os buracos da cidade" é um assunto; não dá para apurar um assunto. A pauta nasce quando o assunto vira uma pergunta que tem resposta: quantos buracos foram tapados de fato, em que período, segundo que registro? A promessa pública é um ótimo ponto de partida, porque fornece a régua. E a resposta da prefeitura ensina mais uma coisa: capacidade não é meta, e o leitor merece saber a diferença.</p>
+                    <p class="case-sources">Para ler: <a target="_blank" rel="noopener noreferrer" href="https://www.campograndenews.com.br/cidades/capital/prefeitura-projetou-tapar-3-mil-buracos-por-dia-mas-media-nao-chega-a-1-000">Campo Grande News, 09/12/2026</a>.</p>
+                </article>
+
+                <article class="caso item-caso" id="presentao">
+                    <div class="case-meta">Checagem · Agência Lupa · 15 de dezembro de 2026</div>
+                    <h3>O "presentão" de Trump que a BBC nunca noticiou</h3>
+                    <p><strong>O que é.</strong> Um post de Instagram com mais de 136 mil curtidas dizia que Donald Trump tinha prometido um "presentão" ao Brasil no Ano Novo, depois de uma reunião com Flávio Bolsonaro, e atribuía a informação à BBC. Ethel Rudnitzki, da Lupa, procurou nos canais oficiais da Casa Branca e do Departamento de Estado, no perfil do presidente americano, na própria BBC e no Google Notícias. Não achou nem o anúncio nem a reunião. Veredito: falso.</p>
+                    <p><strong>Por que importa.</strong> O truque é velho: a versão vem emprestada de uma fonte de prestígio, para parecer fato. A checagem desmonta o truque indo a dois lugares, a quem teria dito e a quem teria noticiado. E mostra um detalhe que pouca gente valoriza: a ausência de registro, quando procurada no lugar certo, também é informação.</p>
+                    <p class="case-sources">Para ler: <a target="_blank" rel="noopener noreferrer" href="https://www.agencialupa.org/verificacao/2026/12/15/e-falso-que-trump-prometeu-presentao-ao-brasil-no-ano-novo/">Agência Lupa, 15/12/2026</a>.</p>
+                </article>
+
+                <article class="caso item-caso" id="g1-transparencia">
+                    <div class="case-meta">Transparência do método · g1 RS · 11 de agosto de 2026</div>
+                    <h3>Como nasce uma notícia no g1 RS</h3>
+                    <p><strong>O que é.</strong> No Projeto Transparência, o g1 do Rio Grande do Sul mostrou em texto e vídeo o caminho de uma notícia sobre cidades sem luz depois de um temporal: a informação chega pelos repórteres do interior, é cruzada com o que a redação já reuniu, confirmada com as concessionárias e atualizada ao longo do dia, dizendo ao leitor o que está verificado e o que ainda pode mudar.</p>
+                    <p><strong>Por que importa.</strong> Contar ao leitor como se apurou deixou de ser bastidor e virou parte da notícia. Três perguntas resumem o método e servem para qualquer relato: o que eu sei, como eu sei e o que ainda falta confirmar. Uma redação que responde às três em público dá ao leitor um jeito de confiar e, também, de cobrar.</p>
+                    <p class="case-sources">Para ver: <a target="_blank" rel="noopener noreferrer" href="https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/08/11/transparencia-apuracao-g1.ghtml">g1 RS, 11/08/2026</a>, com o vídeo.</p>
+                </article>
+
+                <article class="caso item-caso" id="bacalhau">
+                    <div class="case-meta">Erro e correção · Valor Econômico · 15 de dezembro de 2026</div>
+                    <h3>O cacau que era bacalhau</h3>
+                    <p><strong>O que é.</strong> O Valor publicou um aviso de correção: a reportagem sobre o reajuste de preços da Ofner, na edição de 14 de dezembro, dizia que a empresa importa cacau da Noruega. O correto é bacalhau.</p>
+                    <p><strong>Por que importa.</strong> A Noruega não produz cacau, e quem lesse a frase pensando no mundo real teria parado nela. É o tipo de erro que passa quando o texto é conferido só contra o rascunho, e não contra a realidade. A outra metade da lição é a correção: aviso publicado, à vista, sem esconder o erro. Errar acontece; corrigir em público é o que mantém a confiança.</p>
+                    <p class="case-sources">Para ler: <a target="_blank" rel="noopener noreferrer" href="https://valor.globo.com/opiniao/noticia/2026/12/15/correcao.ghtml">Valor Econômico, 15/12/2026</a>.</p>
+                </article>
+
+                <article class="caso item-caso" id="backstory">
+                    <div class="case-meta">IA na apuração · Nieman Lab · 19 de agosto de 2026</div>
+                    <h3>Backstory, a IA que investiga imagens, e o erro dela</h3>
+                    <p><strong>O que é.</strong> Andrew Deck, do Nieman Lab, testou o Backstory, ferramenta experimental do Google DeepMind para checadores. Recebe uma imagem e uma pergunta, verifica se ela foi gerada ou manipulada por IA, procura onde mais apareceu, lê marcas d'água e selos de origem embutidos no arquivo e devolve um relatório com os passos que seguiu. Mike Caulfield, criador do método de leitura lateral, avalia que um trabalho de uns 50 minutos cai para 3. No teste do repórter, porém, a ferramenta confundiu a foto dele com a de outro jornalista parecido e só acertou quando ele digitou o próprio nome. O uso ainda é restrito a testadores.</p>
+                    <p><strong>Por que importa.</strong> A IA acertou o método e errou a pessoa. É o resumo do que ela pode fazer pela apuração: adiantar a primeira passada e registrar os passos, o que é muito. A confirmação continua humana, e é o registro dos passos que permite a alguém conferir onde a máquina tropeçou. O que a IA aponta é pista, não fato.</p>
+                    <p class="case-sources">Para ler: <a target="_blank" rel="noopener noreferrer" href="https://www.niemanlab.org/2026/08/googles-new-ai-tool-helps-fact-checkers-investigate-ai-fakes/">Nieman Lab, 19/08/2026</a> (em inglês).</p>
+                </article>
+
+                <h3 class="subgrupo">As leituras</h3>
+
+                <article class="caso item-leitura" id="santana">
+                    <div class="case-meta">O que é apurar · Em Questão, 2009 · acesso aberto</div>
+                    <h3>Santana: o repórter e o jornalista cordial</h3>
+                    <p><strong>O que é.</strong> Adriana Santana comparou como três jornais de Pernambuco cobriram a mesma entrevista coletiva, sobre queda de homicídios, em janeiro de 2008, e mediu o que cada um apurou com uma régua de dez critérios. O resultado: fonte oficial única, número sem explicação, pouco contexto. A autora chama de "jornalista cordial", num aceno ao "homem cordial" de Sérgio Buarque de Holanda, quem não sai a campo e depende da assessoria.</p>
+                    <p><strong>Por que importa.</strong> Mostra, com uma régua que qualquer um pode aplicar, que apurar vale para a nota de três linhas tanto quanto para a grande reportagem. E faz uma ressalva honesta: mais apuração dá texto mais informativo, mas não garante a verdade.</p>
+                    <p class="case-sources">Para ler: SANTANA, Adriana. O repórter e o jornalista cordial: sobre o papel da apuração no jornalismo. <em>Em Questão</em>, Porto Alegre, v. 15, n. 1, p. 125-140, 2009. <a target="_blank" rel="noopener noreferrer" href="https://dialnet.unirioja.es/descarga/articulo/6134689.pdf">PDF no Dialnet</a>.</p>
+                </article>
+
+                <article class="caso item-leitura" id="tambosi">
+                    <div class="case-meta">O que é apurar · Estudos em Jornalismo e Mídia, 2005 · acesso aberto</div>
+                    <h3>Tambosi: informação não é conhecimento</h3>
+                    <p><strong>O que é.</strong> Orlando Tambosi separa informação de conhecimento. Na filosofia, saber é ter uma crença verdadeira e justificada. O exemplo é um relógio marcando 10h30: quem olha sem saber se ele funciona tem informação, não conhecimento.</p>
+                    <p><strong>Por que importa.</strong> O autor conclui que o jornalismo declaratório, o que só registra o que a fonte disse, tem dificuldade de chegar à verdade, e que o jornalismo de investigação pode, sim, produzir conhecimento. Em oito páginas, dá a base para a pergunta que todo repórter deveria se fazer: como eu sei disso?</p>
+                    <p class="case-sources">Para ler: TAMBOSI, Orlando. Informação e conhecimento no jornalismo. <em>Estudos em Jornalismo e Mídia</em>, Florianópolis, v. 2, n. 2, p. 31-38, 2005. <a target="_blank" rel="noopener noreferrer" href="https://periodicos.ufsc.br/index.php/jornalismo/article/view/2139">Página da revista</a>.</p>
+                </article>
+
+                <article class="caso item-leitura" id="rocha-noronha">
+                    <div class="case-meta">O que é apurar · Estudos em Comunicação, 2016 · acesso aberto</div>
+                    <h3>Rocha e Noronha: o método da Agência Pública</h3>
+                    <p><strong>O que é.</strong> Paula Melani Rocha e Mariana Galvão Noronha analisaram quatro reportagens premiadas da Agência Pública, com 63 fontes, e descreveram o que as repórteres fizeram: leram processos e atas, entrevistaram fontes primárias e não só oficiais, observaram no local, cruzaram dados, checaram e rechecaram, usaram a Lei de Acesso.</p>
+                    <p><strong>Por que importa.</strong> Existe um método de apuração, e ele não é uma linha reta: vai e volta entre apurar, escrever e verificar. Não é o método da ciência, é um saber profissional, com marca de quem o pratica.</p>
+                    <p class="case-sources">Para ler: ROCHA, Paula Melani; NORONHA, Mariana Galvão. As especificidades da apuração no processo de produção da reportagem. <em>Estudos em Comunicação</em>, n. 23, p. 171-193, 2016. <a target="_blank" rel="noopener noreferrer" href="https://doi.org/10.20287/ec.n23.a08">DOI 10.20287/ec.n23.a08</a>.</p>
+                </article>
+
+                <article class="caso item-leitura" id="meditsch">
+                    <div class="case-meta">O que é apurar · BOCC, 1997 · acesso aberto</div>
+                    <h3>Meditsch: o jornalismo é uma forma de conhecimento?</h3>
+                    <p><strong>O que é.</strong> O texto clássico de Eduardo Meditsch defende que o jornalismo produz um conhecimento próprio, diferente do da ciência, e não uma ciência malfeita.</p>
+                    <p><strong>Por que importa.</strong> Se o jornalismo é uma forma de conhecer o mundo, a apuração é o seu método, e o repórter responde por ele. Meditsch avisa também do risco: esse conhecimento pode tanto reproduzir outros saberes quanto degradá-los, muitas vezes ao mesmo tempo.</p>
+                    <p class="case-sources">Para ler: MEDITSCH, Eduardo. <em>O jornalismo é uma forma de conhecimento?</em> Covilhã: BOCC, 1997. <a target="_blank" rel="noopener noreferrer" href="https://arquivo.bocc.ubi.pt/pag/meditsch-eduardo-jornalismo-conhecimento.pdf">PDF na BOCC</a>.</p>
+                </article>
+
+                <article class="caso item-leitura" id="gislene-silva">
+                    <div class="case-meta">A pauta · Estudos em Jornalismo e Mídia, 2005 · acesso aberto</div>
+                    <h3>Gislene Silva: por que um fato vira notícia</h3>
+                    <p><strong>O que é.</strong> Gislene Silva organiza os critérios de noticiabilidade em três instâncias: no próprio fato (conflito, proximidade, tragédia e outros valores-notícia), no tratamento que a redação dá a ele (prazo, condições de trabalho, cultura profissional) e na visão de mundo que orienta a escolha (fundamentos éticos e de conhecimento).</p>
+                    <p><strong>Por que importa.</strong> Pauta não é assunto: é uma escolha, e dá para dizer por que se escolheu. O quadro das três instâncias ajuda a enxergar o que pesou em cada decisão.</p>
+                    <p class="case-sources">Para ler: SILVA, Gislene. Para pensar critérios de noticiabilidade. <em>Estudos em Jornalismo e Mídia</em>, Florianópolis, v. 2, n. 1, p. 95-107, 2005. <a target="_blank" rel="noopener noreferrer" href="https://periodicos.ufsc.br/index.php/jornalismo/article/view/2091">Página da revista</a>.</p>
+                </article>
+
+                <article class="caso item-leitura" id="piccinin">
+                    <div class="case-meta">A pauta e a IA · Brazilian Journalism Research, 2025 · acesso aberto</div>
+                    <h3>Piccinin, Paulino e Santos: a pauta sugerida por IA</h3>
+                    <p><strong>O que é.</strong> Fabiana Piccinin, Rita Paulino e Marcio Carneiro dos Santos testaram o "Pauteiro", um assistente de IA que sugere temas, ângulos, fontes e formatos ao editor, que mantém a decisão final. Propõem quatro níveis de controle, do jornalista no comando até a dependência completa da máquina.</p>
+                    <p><strong>Por que importa.</strong> Os ganhos são rapidez e ângulos novos. Os riscos são viés, valorizar demais o que já é popular, depender da sugestão e receber dado inventado, motivo pelo qual o assistente nem deveria indicar contato de fonte. Os resultados ainda são preliminares, mas o mapa de riscos já serve.</p>
+                    <p class="case-sources">Para ler: PICCININ, Fabiana; PAULINO, Rita; SANTOS, Marcio Carneiro dos. Gatekeeper reload: a expansão da pauta em tempos de inteligência artificial. <em>Brazilian Journalism Research</em>, v. 21, n. 3, e1803, 2025. <a target="_blank" rel="noopener noreferrer" href="https://doi.org/10.25200/BJR.v21n3.2025.1803">DOI 10.25200/BJR.v21n3.2025.1803</a>.</p>
+                </article>
+
+                <article class="caso item-leitura" id="souza-ramos">
+                    <div class="case-meta">Fontes · Novos Olhares, 2019 · acesso aberto</div>
+                    <h3>Souza e Ramos: "ouça sempre o outro lado"</h3>
+                    <p><strong>O que é.</strong> Elise Azambuja Souza e Júlia Capovilla Luz Ramos leram os manuais de redação da Folha, do Estadão, de O Globo, de Zero Hora e do Estado de Minas para ver o que eles dizem sobre a pluralidade de fontes.</p>
+                    <p><strong>Por que importa.</strong> Quase todos reduzem a pluralidade a ouvir o outro lado quando há polêmica, um ritual que nem sempre funciona, porque um assunto costuma ter mais de dois lados e nem todo lado tem o mesmo peso. Só o manual da Folha discute os limites da regra. A pergunta que fica para o repórter é outra: que fonte está faltando?</p>
+                    <p class="case-sources">Para ler: SOUZA, Elise Azambuja; RAMOS, Júlia Capovilla Luz. "Ouça sempre o outro lado": a pluralidade de fontes na perspectiva dos manuais de redação. <em>Novos Olhares</em>, v. 8, n. 1, p. 109-119, 2019. <a target="_blank" rel="noopener noreferrer" href="https://doi.org/10.11606/issn.2238-7714.no.2019.155227">DOI 10.11606/issn.2238-7714.no.2019.155227</a>.</p>
+                </article>
+
+                <article class="caso item-leitura" id="karam-schmitz">
+                    <div class="case-meta">Fontes e ética · Intexto, 2010 · acesso aberto</div>
+                    <h3>Karam e Schmitz: a ética de lado a lado</h3>
+                    <p><strong>O que é.</strong> Francisco José Karam e Aldo Antonio Schmitz põem frente a frente a ética das fontes de notícias e a deontologia dos jornalistas: responsabilidades, conflitos, direitos e as relações promíscuas que às vezes se formam entre os dois lados.</p>
+                    <p><strong>Por que importa.</strong> A qualidade da notícia depende também da fonte, e a relação com ela tem regras dos dois lados. O texto ajuda a pensar o off, o anonimato e o cuidado com a fonte vulnerável sem tratar a fonte como inimiga nem como amiga.</p>
+                    <p class="case-sources">Para ler: KARAM, Francisco José; SCHMITZ, Aldo Antonio. A ética de lado a lado: fontes de notícias e jornalistas frente a frente. <em>Intexto</em>, Porto Alegre, v. 2, n. 23, p. 171-182, 2010. <a target="_blank" rel="noopener noreferrer" href="https://seer.ufrgs.br/index.php/intexto/article/view/15887">Página da revista</a>.</p>
+                </article>
+
+                <article class="caso item-leitura" id="christofoletti-vieira">
+                    <div class="case-meta">Erro e correção · RuMoRes, 2025 · acesso aberto</div>
+                    <h3>Christofoletti e Vieira: erro jornalístico ou fake news?</h3>
+                    <p><strong>O que é.</strong> Rogério Christofoletti e Lívia de Souza Vieira questionam a separação limpa entre erro jornalístico (sem intenção) e notícia falsa (com intenção), porque o erro também pode ser deliberado. Analisam como veículos digitais corrigiram dois casos de 2024: a notícia de que o Brasil estaria inabitável em 50 anos e o vídeo de um suposto encontro de Pablo Marçal com Trump.</p>
+                    <p><strong>Por que importa.</strong> Os autores encontram falhas nos processos de correção dos próprios veículos. Junto com o caso do bacalhau, desta mesma leva, ajuda a ver que corrigir bem é parte da apuração, não um acidente depois dela.</p>
+                    <p class="case-sources">Para ler: CHRISTOFOLETTI, Rogério; VIEIRA, Lívia de Souza. Erro jornalístico ou fake news? Tensões técnico-conceituais no ecossistema digital. <em>RuMoRes</em>, São Paulo, v. 19, n. 37, p. 222-242, 2025. <a target="_blank" rel="noopener noreferrer" href="https://revistas.usp.br/Rumores/article/view/236338">Página da revista</a>.</p>
+                </article>
+
+                <article class="caso item-leitura" id="steensen">
+                    <div class="case-meta">Verificação · Journalism Studies, 2022 · acesso aberto no repositório</div>
+                    <h3>Steensen e colegas: a crítica da fonte</h3>
+                    <p><strong>O que é.</strong> Steen Steensen, Valérie Bélair-Gagnon, Lucas Graves, Bente Kalsnes e Oscar Westlund propõem a crítica da fonte, tradição escandinava que vem da história, como alternativa à verificação do tipo "verdadeiro ou falso". O artigo, em inglês, termina com três normas: afirmar com modéstia, ser transparente sobre como se chegou à afirmação e refletir sobre o lugar de quem afirma.</p>
+                    <p><strong>Por que importa.</strong> Nem toda informação cabe no carimbo de verdadeiro ou falso. Avaliar quem produziu o material, com que interesse e em que contexto é o que permite dizer ao leitor quanto se pode confiar nele, e é a mesma ideia de transparência que aparece no caso do g1 RS.</p>
+                    <p class="case-sources">Para ler: STEENSEN, Steen et al. Journalism and source criticism: revised approaches to assessing truth-claims. <em>Journalism Studies</em>, v. 23, n. 16, p. 2119-2137, 2022. <a target="_blank" rel="noopener noreferrer" href="https://oda.oslomet.no/oda-xmlui/handle/11250/3031252">Versão aberta no repositório da OsloMet</a> (em inglês).</p>
+                </article>
+            </section>
+            <p class="fecho">Nova leva toda semana. Todas as referências foram conferidas na fonte em 17 de dezembro de 2026.</p>
+        </main>
+
+        <footer>
+            <p>Apuração com apuro · Apuração Jornalística · Artur Araújo · <a target="_blank" rel="noopener noreferrer" href="https://professorarturaraujo.com/apuracao-jornalistica-2027/">Página da disciplina</a> · <a target="_blank" rel="noopener noreferrer" href="https://araujofamilia.github.io/guia-fontes-digitais/guia-fontes-digitais.html">Guia de Fontes Digitais</a></p>
+            <button class="back-to-top" id="back-to-top" aria-label="Voltar ao topo">↑</button>
+        </footer>
+    </div>
+
+    <script>
+        document.getElementById('stat-rodadas').textContent = document.querySelectorAll('.rodada').length;
+        document.getElementById('stat-casos').textContent = document.querySelectorAll('.item-caso').length;
+        document.getElementById('stat-leituras').textContent = document.querySelectorAll('.item-leitura').length;
+        const topo = document.getElementById('back-to-top');
+        window.addEventListener('scroll', () => { topo.classList.toggle('show', window.pageYOffset > 300); });
+        topo.addEventListener('click', () => { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+    </script>
+</body>
+</html>
